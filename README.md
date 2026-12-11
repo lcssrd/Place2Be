@@ -1,6 +1,6 @@
 # Place2be (« The place to be »)
 
-**Version 1.0.1** · Licence [GNU GPL v3](LICENSE) · © 2026 Lucas Seraudie · Dépôt : <https://github.com/lcssrd/Place2Be>
+**Version 1.0.2** · Licence [GNU GPL v3](LICENSE) · © 2026 Lucas Seraudie · Dépôt : <https://github.com/lcssrd/Place2Be>
 
 Place2be sert à placer les étudiants en stage. Tout tient dans un seul fichier HTML (`Place2be.html`) qui s'ouvre dans le navigateur. Il n'y a rien à installer, ni serveur, ni compte à créer. L'interface adopte un style « Brutalist » : contours francs, ombres dures, aplats de couleur.
 
@@ -495,6 +495,11 @@ Tout le code se trouve dans `Place2be.html`, organisé ainsi :
 ---
 
 ## 18. Historique des versions
+
+### 1.0.2 — 11 décembre 2026
+
+- Barre du haut lisible sur les écrans de portable : entre 861 et 1640 px de large, le titre ne passe plus sous les onglets et le bouton Réglages reste à l'écran (barre compacte jusqu'à 1640 px, sur deux lignes jusqu'à 1400 px).
+- Sur mobile, les séparateurs de la barre du haut sont masqués ; barres de défilement aux couleurs du thème.
 
 ### 1.0.1 — 11 décembre 2026
 

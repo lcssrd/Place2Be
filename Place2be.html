@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="fr">
 <!--
-  Place2be (« The place to be ») - version 1.0.1
+  Place2be (« The place to be ») - version 1.0.2
   Placement des étudiants en stage : carte, temps de trajet, placement automatique et parcours.
 
   Copyright (C) 2026 Lucas Seraudie
@@ -1347,7 +1347,7 @@ td .db-sub{display:block;margin-top:1px}
       <button class="btn sm" type="button" data-act="clear-assign">Vider les placements</button>
       <button class="btn sm danger" type="button" data-act="reset-all">Nouvelle session</button>
     </div>
-    <p class="about">Place2be <span id="aboutVer">v1.0.1</span> · © 2026 Lucas Seraudie · Logiciel libre sous licence <a href="https://www.gnu.org/licenses/gpl-3.0.html" target="_blank" rel="noopener">GNU GPL v3</a>, fourni sans aucune garantie · <a href="https://github.com/lcssrd/Place2Be" target="_blank" rel="noopener">Code source</a></p>
+    <p class="about">Place2be <span id="aboutVer">v1.0.2</span> · © 2026 Lucas Seraudie · Logiciel libre sous licence <a href="https://www.gnu.org/licenses/gpl-3.0.html" target="_blank" rel="noopener">GNU GPL v3</a>, fourni sans aucune garantie · <a href="https://github.com/lcssrd/Place2Be" target="_blank" rel="noopener">Code source</a></p>
     <div class="dlg-foot"><button class="btn primary" value="ok" type="submit">Terminé</button></div>
   </form>
 </dialog>
@@ -1405,7 +1405,7 @@ const REF_BUILTIN_STAMP = "aucune-liste-integree";
 <script>
 'use strict';
 /* =========================================================
-   Place2be (« The place to be ») v1.0.1 — placement des étudiants en stage (application autonome)
+   Place2be (« The place to be ») v1.0.2 — placement des étudiants en stage (application autonome)
    © 2026 Lucas Seraudie — logiciel libre sous licence GNU GPL v3 (voir l'en-tête du fichier)
    Données sauvegardées dans un fichier .json (+ copie locale)
    ========================================================= */
@@ -1457,7 +1457,7 @@ $$('[data-icon]').forEach(el => { el.outerHTML = ico(el.dataset.icon, 18); });
 
 /* ---------- État ---------- */
 /* version de l'application et crédit de l'auteur (à garder dans toute version modifiée) */
-const APP_VERSION = '1.0.1';
+const APP_VERSION = '1.0.2';
 const APP_REPO = 'https://github.com/lcssrd/Place2Be';
 $('#aboutVer').textContent = 'v' + APP_VERSION;
 const LS_KEY = 'placements-stages:v1';
